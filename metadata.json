@@ -1,0 +1,6 @@
+{
+  "name": "رصيد — إدارة المصاريف الشخصية",
+  "description": "تطبيق ويب متكامل لإدارة المصاريف الشخصية والميزانيات باللغة العربية مع دعم تحويل العملات الفوري بين الدولار والليرة اللبنانية والريال السعودي واليورو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
